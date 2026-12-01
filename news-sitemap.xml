@@ -156,6 +156,83 @@
     </news:news>
   </url>
   <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-vi-mo/vi/5-su-kien-vi-mo-tieu-diem-gia-vang-sjc-cham-moc-136-trieu-dong-01-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>vi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:00.000Z</news:publication_date>
+      <news:title>5 sự kiện vĩ mô tiêu điểm: Giá vàng SJC chạm mốc 136 triệu đồng</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-vi-mo/en/5-key-macro-events-sjc-gold-price-touches-136-million-vnd-01-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:00.000Z</news:publication_date>
+      <news:title>5 Key Macro Events: SJC Gold Price Touches 136 Million VND</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-vi-mo/ko/5-key-macro-events-sjc-gold-price-touches-136-million-vnd-01-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:00.000Z</news:publication_date>
+      <news:title>5가지 핵심 거시경제 이벤트: SJC 금값 1억 3,600만 동 돌파</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-vi-mo/zh/5-key-macro-events-sjc-gold-price-touches-136-million-vnd-01-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>zh-Hant</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:00.000Z</news:publication_date>
+      <news:title>5 大宏觀焦點事件：SJC 黃金價格觸及 1.36 億越南盾</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-vi-mo/th/5-key-macro-events-sjc-gold-price-touches-136-million-vnd-01-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>th</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:00.000Z</news:publication_date>
+      <news:title>5 เหตุการณ์เศรษฐกิจมหภาคเด่น: ราคาทองคำ SJC แตะ 136 ล้านดอง</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-vi-mo/ar/5-key-macro-events-sjc-gold-price-touches-136-million-vnd-01-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:00.000Z</news:publication_date>
+      <news:title>5 أحداث اقتصاد كلي محورية: سعر الذهب SJC يلامس 136 مليون دونج فيتنامي</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-vi-mo/ja/5-key-macro-events-sjc-gold-price-touches-136-million-vnd-01-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:00.000Z</news:publication_date>
+      <news:title>5つの主要マクロイベント：SJC金価格が1億3600万ドンに達する</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://tintucchungkhoan24h.com/world-news/vi/noi-lo-fed-tang-lai-suat-bien-dong-ai-trien-vong-thi-truong-toan-cau-2026-01-12-2026/</loc>
     <news:news>
       <news:publication>
