@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/vi/buffett-qua-doi-va-fed-tang-lai-suat-cu-soc-thi-truong-03-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>vi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:00:00.000Z</news:publication_date>
+      <news:title>Buffett qua đời và Fed tăng lãi suất: Cú sốc thị trường</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/en/buffett-dies-at-96-as-fed-rate-hikes-threaten-ai-boom-market-shock-03-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:00:00.000Z</news:publication_date>
+      <news:title>Buffett Dies at 96 as Fed Rate Hikes Threaten AI Boom: Market Shock</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/ko/buffett-dies-at-96-as-fed-rate-hikes-threaten-ai-boom-market-shock-03-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:00:00.000Z</news:publication_date>
+      <news:title>버핏 96세로 별세, 연준 금리 인상: 시장 대충격</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/zh/buffett-dies-at-96-as-fed-rate-hikes-threaten-ai-boom-market-shock-03-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>zh-Hant</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:00:00.000Z</news:publication_date>
+      <news:title>巴菲特96歲逝世聯准會升息夾擊：市場迎來劇震</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/th/buffett-dies-at-96-as-fed-rate-hikes-threaten-ai-boom-market-shock-03-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>th</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:00:00.000Z</news:publication_date>
+      <news:title>บัฟเฟตต์เสียชีวิตและเฟดขึ้นดอกเบี้ย: ช็อกตลาดโลก</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/ar/buffett-dies-at-96-as-fed-rate-hikes-threaten-ai-boom-market-shock-03-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:00:00.000Z</news:publication_date>
+      <news:title>وفاة بافيت عن 96 عاماً ورفع الفائدة يهددان طفرة الذكاء الاصطناعي</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/ja/buffett-dies-at-96-as-fed-rate-hikes-threaten-ai-boom-market-shock-03-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:00:00.000Z</news:publication_date>
+      <news:title>バフェット氏が96歳で死去、FRBの利上げがAIブームを脅かす：市場に衝撃</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/vi/co-phieu-ngan-hang-dan-song-vn-index-but-pha-manh-hon-23-diem-02-12-2026/</loc>
     <news:news>
       <news:publication>
