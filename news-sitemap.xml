@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/vi/nganh-ngan-hang-lam-tru-do-bat-dong-san-cho-tin-hieu-but-pha-06-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>vi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T17:00:00.000Z</news:publication_date>
+      <news:title>Ngành Ngân hàng làm trụ đỡ, Bất động sản chờ tín hiệu bứt phá</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/en/banking-industry-acts-as-support-real-estate-awaits-breakout-signal-06-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T17:00:00.000Z</news:publication_date>
+      <news:title>Banking Industry Acts as Support, Real Estate Awaits Breakout Signal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/ko/banking-industry-acts-as-support-real-estate-awaits-breakout-signal-06-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T17:00:00.000Z</news:publication_date>
+      <news:title>은행권이 버팀목 역할, 부동산은 돌파 신호 대기 중</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/zh/banking-industry-acts-as-support-real-estate-awaits-breakout-signal-06-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>zh-Hant</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T17:00:00.000Z</news:publication_date>
+      <news:title>銀行業發揮支撐作用，房地產等待突破信號</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/th/banking-industry-acts-as-support-real-estate-awaits-breakout-signal-06-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>th</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T17:00:00.000Z</news:publication_date>
+      <news:title>กลุ่มธนาคารเป็นเสาหลักสนับสนุน อสังหาริมทรัพย์รอสัญญาณพุ่งทะยาน</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/ar/banking-industry-acts-as-support-real-estate-awaits-breakout-signal-06-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T17:00:00.000Z</news:publication_date>
+      <news:title>القطاع المصرفي يشكل ركيزة دعم، والعقارات تنتظر إشارة الاختراق</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/ja/banking-industry-acts-as-support-real-estate-awaits-breakout-signal-06-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T17:00:00.000Z</news:publication_date>
+      <news:title>銀行業界が支柱となり、不動産は突破の兆しを待つ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://tintucchungkhoan24h.com/diem-tin-vi-mo/vi/vang-cham-140-trieu-bitcoin-thao-chay-dong-tien-100-ty-usd-di-dau-06-12-2026/</loc>
     <news:news>
       <news:publication>
