@@ -1003,6 +1003,83 @@
     </news:news>
   </url>
   <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/vi/dot-tang-lai-suat-cua-fed-giao-dich-23-gio-su-chuyen-dich-mo-hinh-thi-truong-toan-cau-07-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>vi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00.000Z</news:publication_date>
+      <news:title>Đợt Tăng Lãi Suất Của Fed &amp; Giao Dịch 23 Giờ: Sự Chuyển Dịch Mô Hình Thị Trường Toàn Cầu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/en/fed-rate-hike-23-hour-trading-global-market-paradigm-shift-07-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00.000Z</news:publication_date>
+      <news:title>Fed Rate Hike &amp; 23-Hour Trading: Global Market Paradigm Shift</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/ko/fed-rate-hike-23-hour-trading-global-market-paradigm-shift-07-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00.000Z</news:publication_date>
+      <news:title>연준 금리 인상 및 23시간 거래: 글로벌 시장 패러다임 전환</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/zh/fed-rate-hike-23-hour-trading-global-market-paradigm-shift-07-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>zh-Hant</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00.000Z</news:publication_date>
+      <news:title>聯準會升息與23小時交易：全球市場範式轉變</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/th/fed-rate-hike-23-hour-trading-global-market-paradigm-shift-07-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>th</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00.000Z</news:publication_date>
+      <news:title>การปรับขึ้นอัตราดอกเบี้ยของ Fed และการซื้อขาย 23 ชั่วโมง: การเปลี่ยนแปลงครั้งใหญ่ของตลาดโลก</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/ar/fed-rate-hike-23-hour-trading-global-market-paradigm-shift-07-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00.000Z</news:publication_date>
+      <news:title>رفع أسعار الفائدة من الفيدرالي والتداول على مدار 23 ساعة: تحول نموذج السوق العالمية</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/ja/fed-rate-hike-23-hour-trading-global-market-paradigm-shift-07-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00.000Z</news:publication_date>
+      <news:title>FRBの利上げと23時間取引：グローバル市場のパラダイムシフト</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/vi/nganh-ngan-hang-lam-tru-do-bat-dong-san-cho-tin-hieu-but-pha-06-12-2026/</loc>
     <news:news>
       <news:publication>
