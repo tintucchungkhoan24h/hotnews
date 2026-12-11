@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/vi/nganh-ngan-hang-phan-hoa-tim-kiem-dong-luc-giua-ap-luc-thanh-khoan-11-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>vi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00.000Z</news:publication_date>
+      <news:title>Ngành Ngân hàng Phân hóa: Tìm Kiếm Động Lực Giữa Áp Lực Thanh Khoản</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/en/banking-sector-divergence-searching-for-momentum-amid-liquidity-pressure-11-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00.000Z</news:publication_date>
+      <news:title>Banking Sector Divergence: Searching for Momentum Amid Liquidity Pressure</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/ko/banking-sector-divergence-searching-for-momentum-amid-liquidity-pressure-11-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00.000Z</news:publication_date>
+      <news:title>은행 업종의 차별화: 유동성 압박 속에서 모멘텀 찾기</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/zh/banking-sector-divergence-searching-for-momentum-amid-liquidity-pressure-11-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>zh-Hant</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00.000Z</news:publication_date>
+      <news:title>銀行業分化：在流動性壓力中尋找動力</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/th/banking-sector-divergence-searching-for-momentum-amid-liquidity-pressure-11-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>th</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00.000Z</news:publication_date>
+      <news:title>การแยกตัวของกลุ่มธนาคาร: การค้นหาแรงขับเคลื่อนท่ามกลางความกดดันด้านสภาพคล่อง</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/ar/banking-sector-divergence-searching-for-momentum-amid-liquidity-pressure-11-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00.000Z</news:publication_date>
+      <news:title>تباين قطاع البنوك: البحث عن الزخم وسط ضغوط السيولة</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/ja/banking-sector-divergence-searching-for-momentum-amid-liquidity-pressure-11-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00.000Z</news:publication_date>
+      <news:title>銀行セクターの二極化：流動性圧力の中で動機を探る</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://tintucchungkhoan24h.com/diem-tin-vi-mo/vi/fed-tang-lai-suat-ap-luc-ty-gia-va-co-hoi-giai-ngan-von-noi-11-12-2026/</loc>
     <news:news>
       <news:publication>
