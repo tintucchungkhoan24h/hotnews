@@ -310,6 +310,83 @@
     </news:news>
   </url>
   <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/vi/cap-nhat-vi-mo-toan-cau-fed-tang-lai-suat-giua-luc-nvidia-va-israel-chao-dao-11-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>vi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00.000Z</news:publication_date>
+      <news:title>Cập Nhật Vĩ Mô Toàn Cầu: Fed Tăng Lãi Suất Giữa Lúc Nvidia và Israel Chao Đảo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/en/global-macro-update-fed-hikes-rates-as-nvidia-and-israel-face-turmoil-11-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00.000Z</news:publication_date>
+      <news:title>Global Macro Update: Fed Hikes Rates as Nvidia and Israel Face Turmoil</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/ko/global-macro-update-fed-hikes-rates-as-nvidia-and-israel-face-turmoil-11-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00.000Z</news:publication_date>
+      <news:title>글로벌 거시경제 업데이트: 엔비디아와 이스라엘 격랑 속 연준 금리 인상</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/zh/global-macro-update-fed-hikes-rates-as-nvidia-and-israel-face-turmoil-11-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>zh-Hant</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00.000Z</news:publication_date>
+      <news:title>全球總經更新：聯準會升息迎擊輝達危機與以色列政壇震盪</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/th/global-macro-update-fed-hikes-rates-as-nvidia-and-israel-face-turmoil-11-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>th</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00.000Z</news:publication_date>
+      <news:title>อัปเดตมหภาคโลก: เฟดขึ้นดอกเบี้ยท่ามกลางวิกฤต Nvidia และความปั่นป่วนในอิสราเอล</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/ar/global-macro-update-fed-hikes-rates-as-nvidia-and-israel-face-turmoil-11-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00.000Z</news:publication_date>
+      <news:title>تحديث الاقتصاد الكلي العالمي: الفيدرالي يرفع الفائدة وسط اضطرابات إنفيديا وإسرائيل</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/ja/global-macro-update-fed-hikes-rates-as-nvidia-and-israel-face-turmoil-11-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00.000Z</news:publication_date>
+      <news:title>世界マクロ経済アップデート：NVIDIAとイスラエルの混乱の中、FRBが利下げに代わり利上げ実施</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/vi/nganh-ngan-hang-day-song-vib-va-klb-but-pha-giua-ap-luc-thi-truong-10-12-2026/</loc>
     <news:news>
       <news:publication>
