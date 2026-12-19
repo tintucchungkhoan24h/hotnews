@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/vi/nganh-ngan-hang-phan-hoa-stb-but-pha-eib-chiu-ap-luc-ban-rong-19-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>vi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:00:00.000Z</news:publication_date>
+      <news:title>Ngành Ngân hàng Phân hóa: STB Bứt phá, EIB Chịu Áp lực Bán Ròng</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/en/banking-sector-divergence-stb-breaks-out-eib-faces-net-selling-pressure-19-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:00:00.000Z</news:publication_date>
+      <news:title>Banking Sector Divergence: STB Breaks Out, EIB Faces Net Selling Pressure</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/ko/banking-sector-divergence-stb-breaks-out-eib-faces-net-selling-pressure-19-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:00:00.000Z</news:publication_date>
+      <news:title>은행권의 양극화: STB 돌파, EIB 순매도 압력 직면</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/zh/banking-sector-divergence-stb-breaks-out-eib-faces-net-selling-pressure-19-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>zh-Hant</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:00:00.000Z</news:publication_date>
+      <news:title>銀行業分化：STB 突破，EIB 面臨淨賣出壓力</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/th/banking-sector-divergence-stb-breaks-out-eib-faces-net-selling-pressure-19-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>th</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:00:00.000Z</news:publication_date>
+      <news:title>กลุ่มธนาคารเกิดการแยกตัว: STB พุ่งแรง, EIB เผชิญแรงขายสุทธิ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/ar/banking-sector-divergence-stb-breaks-out-eib-faces-net-selling-pressure-19-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:00:00.000Z</news:publication_date>
+      <news:title>تباين قطاع البنوك: انطلاقة STB وضغوط بيع صافية على EIB</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/ja/banking-sector-divergence-stb-breaks-out-eib-faces-net-selling-pressure-19-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:00:00.000Z</news:publication_date>
+      <news:title>銀行セクターの二極化：STBの突破とEIBへの売り越し圧力</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://tintucchungkhoan24h.com/diem-tin-vi-mo/vi/vi-mo-2027-lai-suat-nhat-dat-dinh-viet-nam-tung-don-bay-400-trieu-19-12-2026/</loc>
     <news:news>
       <news:publication>
