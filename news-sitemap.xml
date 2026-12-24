@@ -310,6 +310,83 @@
     </news:news>
   </url>
   <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/vi/tom-tat-vi-mo-toan-cau-canh-bao-lam-phat-pce-dia-chinh-tri-trump-iran-24-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>vi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:00:00.000Z</news:publication_date>
+      <news:title>Tóm tắt Vĩ mô Toàn cầu: Cảnh báo Lạm phát PCE &amp; Địa chính trị Trump-Iran</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/en/global-macro-recap-pce-inflation-alert-trump-iran-geopolitics-24-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:00:00.000Z</news:publication_date>
+      <news:title>Global Macro Recap: PCE Inflation Alert &amp; Trump-Iran Geopolitics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/ko/global-macro-recap-pce-inflation-alert-trump-iran-geopolitics-24-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:00:00.000Z</news:publication_date>
+      <news:title>글로벌 거시경제 요약: PCE 물가 경보 및 트럼프-이란 지정학</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/zh/global-macro-recap-pce-inflation-alert-trump-iran-geopolitics-24-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>zh-Hant</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:00:00.000Z</news:publication_date>
+      <news:title>全球總體經濟回顧：PCE通膨警報與川普-伊朗地緣政治</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/th/global-macro-recap-pce-inflation-alert-trump-iran-geopolitics-24-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>th</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:00:00.000Z</news:publication_date>
+      <news:title>สรุปภาพรวมมหภาคทั่วโลก: เตือนภัยเงินเฟ้อ PCE และภูมิรัฐศาสตร์ ทรัมป์-อิหร่าน</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/ar/global-macro-recap-pce-inflation-alert-trump-iran-geopolitics-24-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:00:00.000Z</news:publication_date>
+      <news:title>ملخص الاقتصاد الكلي العالمي: تنبيه تضخم مؤشر نفقات الاستهلاك الشخصي وجيوسياسات ترامب وإيران</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/ja/global-macro-recap-pce-inflation-alert-trump-iran-geopolitics-24-12-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:00:00.000Z</news:publication_date>
+      <news:title>グローバルマクロ総括：PCEインフレへの警戒とトランプ・イラン地政学</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/vi/nhom-ngan-hang-dan-dat-thi-truong-stb-va-lpb-but-pha-giua-ap-luc-chot-loi-23-12-2026/</loc>
     <news:news>
       <news:publication>
