@@ -233,6 +233,83 @@
     </news:news>
   </url>
   <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/vi/thi-truong-toan-cau-2027-lai-suat-fed-tang-bao-dia-chinh-tri-giang-don-vao-co-phieu-02-01-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>vi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00.000Z</news:publication_date>
+      <news:title>Thị trường Toàn cầu 2027: Lãi suất Fed tăng &amp; Bão địa chính trị giáng đòn vào cổ phiếu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/en/global-market-2027-fed-rate-hikes-geopolitical-storms-hit-stocks-02-01-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00.000Z</news:publication_date>
+      <news:title>Global Market 2027: Fed Rate Hikes &amp; Geopolitical Storms Hit Stocks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/ko/global-market-2027-fed-rate-hikes-geopolitical-storms-hit-stocks-02-01-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00.000Z</news:publication_date>
+      <news:title>2027년 글로벌 시장: 연준 금리 인상 및 지정학적 폭풍이 증타를 강타</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/zh/global-market-2027-fed-rate-hikes-geopolitical-storms-hit-stocks-02-01-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>zh-Hant</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00.000Z</news:publication_date>
+      <news:title>2027年全球市場：聯準會升息與地緣政治風暴重創股市</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/th/global-market-2027-fed-rate-hikes-geopolitical-storms-hit-stocks-02-01-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>th</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00.000Z</news:publication_date>
+      <news:title>ตลาดโลกปี 2027: เฟดขึ้นดอกเบี้ยและพายุภูมิรัฐศาสตร์ถล่มตลาดหุ้น</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/ar/global-market-2027-fed-rate-hikes-geopolitical-storms-hit-stocks-02-01-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00.000Z</news:publication_date>
+      <news:title>السوق العالمية 2027: رفع الفائدة من قبل الفيدرالي والعواصف الجيوسياسية تضرب الأسهم</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/world-news/ja/global-market-2027-fed-rate-hikes-geopolitical-storms-hit-stocks-02-01-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00.000Z</news:publication_date>
+      <news:title>グローバル市場2027：FRBの利上げと地政学的嵐が株式市場を直撃</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/vi/co-phieu-ngan-hang-dau-tau-dan-dat-vn-index-but-pha-phien-cuoi-nam-01-01-2027/</loc>
     <news:news>
       <news:publication>
