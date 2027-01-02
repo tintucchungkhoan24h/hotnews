@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/vi/nganh-ngan-hang-dong-luc-dan-dat-va-ap-luc-phan-hoa-cuoi-nam-02-01-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>vi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00.000Z</news:publication_date>
+      <news:title>Ngành Ngân hàng: Động lực dẫn dắt và áp lực phân hóa cuối năm</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/en/banking-industry-driving-forces-and-divergence-pressure-at-year-end-02-01-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00.000Z</news:publication_date>
+      <news:title>Banking Industry: Driving Forces and Divergence Pressure at Year-End</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/ko/banking-industry-driving-forces-and-divergence-pressure-at-year-end-02-01-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00.000Z</news:publication_date>
+      <news:title>은행 업종: 연말 주도 동력과 차별화 압박</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/zh/banking-industry-driving-forces-and-divergence-pressure-at-year-end-02-01-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>zh-Hant</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00.000Z</news:publication_date>
+      <news:title>銀行業：年底的驅動力與分化壓力</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/th/banking-industry-driving-forces-and-divergence-pressure-at-year-end-02-01-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>th</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00.000Z</news:publication_date>
+      <news:title>อุตสาหกรรมธนาคาร: แรงขับเคลื่อนและความกดดันของการแยกตัวในช่วงปลายปี</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/ar/banking-industry-driving-forces-and-divergence-pressure-at-year-end-02-01-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00.000Z</news:publication_date>
+      <news:title>القطاع المصرفي: المحرك الدافع وضغوط التباين في نهاية العام</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tintucchungkhoan24h.com/diem-tin-chung-khoan/ja/banking-industry-driving-forces-and-divergence-pressure-at-year-end-02-01-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Tin Tức Chứng Khoán 24h</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00.000Z</news:publication_date>
+      <news:title>銀行セクター：年末の牽引役と二極化の圧力</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://tintucchungkhoan24h.com/diem-tin-vi-mo/vi/kinh-te-2027-ap-luc-lam-phat-va-buoc-ngoat-tai-san-so-viet-nam-02-01-2027/</loc>
     <news:news>
       <news:publication>
